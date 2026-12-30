@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific: saved Spotify logins and my music data
+.cache*
+data/
+*.db
