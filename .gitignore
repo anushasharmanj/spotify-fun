@@ -226,3 +226,5 @@ __marimo__/
 .cache*
 data/
 *.db
+.claude/settings.local.json
+CLAUDE.md
